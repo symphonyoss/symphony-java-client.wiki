@@ -12,21 +12,20 @@ In order to obtain keys, the application requires the following:
 The SDK makes it easy to generate an authorization model through use of the **AuthorizationClient**. 
 > 
             
+    //Model holding generated session keys. 
+    SymAuth symAuth;
 
-            //Model holding generated session keys. 
-            SymAuth symAuth;
-
-            //Init the Symphony authorization client, which requires both the key and session URL's.  In most cases,
-            //the same fqdn but different URLs.
-            AuthorizationClient authClient = new AuthorizationClient(
-                    System.getProperty("sessionauth.url"),
-                    System.getProperty("keyauth.url"));
+   //Init the Symphony authorization client, which requires both the key and session URL's.  In most cases,
+   //the same fqdn but different URLs.
+   AuthorizationClient authClient = new AuthorizationClient(
+   System.getProperty("sessionauth.url"),
+   System.getProperty("keyauth.url"));
 
 
-            //Set the local keystores that hold the server CA and client certificates
-            authClient.setKeystores(
-                    System.getProperty("truststore.file"),
-                    System.getProperty("truststore.password"),
+   //Set the local keystores that hold the server CA and client certificates
+   authClient.setKeystores(
+   System.getProperty("truststore.file"),
+   System.getProperty("truststore.password"),
                     System.getProperty("certs.dir") + System.getProperty("bot.user") + ".p12",
                     System.getProperty("keystore.password"));
 
