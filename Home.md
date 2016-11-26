@@ -1,3 +1,4 @@
+# IN-PROGRESS / DRAFT
 Welcome the the Symphony Java Client (SJC) wiki!
 
 If you're the type of person to just jump in feet first then take a look at the example code [here](https://github.com/symphonyoss/symphony-java-client/tree/master/symphony-client-examples/src/main/java/org/symphonyoss/examples) and start with the **chatsession** example.
