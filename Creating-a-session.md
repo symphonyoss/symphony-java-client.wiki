@@ -14,23 +14,23 @@ The SDK makes it easy to generate an authorization model through use of the **Au
             
     //Model holding generated session keys. 
     SymAuth symAuth;
-
-   //Init the Symphony authorization client, which requires both the key and session URL's.  In most cases,
-   //the same fqdn but different URLs.
-   AuthorizationClient authClient = new AuthorizationClient(
-   System.getProperty("sessionauth.url"),
-   System.getProperty("keyauth.url"));
-
-
-   //Set the local keystores that hold the server CA and client certificates
-   authClient.setKeystores(
-   System.getProperty("truststore.file"),
-   System.getProperty("truststore.password"),
-                    System.getProperty("certs.dir") + System.getProperty("bot.user") + ".p12",
-                    System.getProperty("keystore.password"));
-
-            //Create a SymAuth which holds both key and session tokens.  This will call the external service.
-             symAuth = authClient.authenticate();
+    
+    //Init the Symphony authorization client, which requires both the key and session URL's.  In most cases,
+    //the same fqdn but different URLs.
+    AuthorizationClient authClient = new AuthorizationClient(
+    System.getProperty("sessionauth.url"),
+    System.getProperty("keyauth.url"));
+    
+    
+    //Set the local keystores that hold the server CA and client certificates
+    authClient.setKeystores(
+    System.getProperty("truststore.file"),
+    System.getProperty("truststore.password"),
+    System.getProperty("certs.dir") + System.getProperty("bot.user") + ".p12",
+    System.getProperty("keystore.password"));
+    
+    //Create a SymAuth which holds both key and session tokens.  This will call the external service.
+    symAuth = authClient.authenticate();
 
 
 ### Using a custom HTTP Client
