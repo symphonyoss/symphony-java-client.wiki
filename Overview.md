@@ -5,6 +5,10 @@ The goal is to get developers to focus on functional development vs the scaffold
 
 This documentation will attempt to break down each part of the SDK in order to help users understand and use the services provided. 
 
+## API DOC
+
+[API DOC](https://symphonyoss.github.io/symphony-java-client/index.html)
+
 
 ## SJC Basic Design Overview
 
@@ -43,6 +47,34 @@ The **SymphonyClient** class (org.symphonyoss.client.SymphonyClient) is a wrappe
 
 This wrapper requires SymAuth object with valid key/session tokens, email of the BOT user and URLs for the POD and Agent Server.  
 
-The SJC comes with a single implementation that can be instantiated from the **SymphonyClientFactory**. The implementation is called **SymphonyBasicClient**.  Initializing this implementation will automatically create all underlying clients and services.  This means your application would be actively connecting and processing all new messages from Symphony POD (through Agent Server).  
+The SJC comes with a single implementation that can be instantiated from the **SymphonyClientFactory**. 
+    
+    SymphonyClientFactory.getClient(SymphonyClientFactory.TYPE.BASIC)
+
+The implementation is called **SymphonyBasicClient**.  Initializing this implementation will automatically create all underlying clients and services.  This means your application would be actively connecting and processing all new messages from Symphony POD (through Agent Server).  
 
 In the event you want to only initialize specific clients and services, implement the SymphonyClient interface directly.  
+
+Example of instantiating the client below: (see [Creating a session](https://github.com/symphonyoss/symphony-java-client/wiki/Creating-a-session) to create SymAuth)
+
+     try {
+
+            //Create a basic client instance.
+            SymphonyClient symClient = SymphonyClientFactory.getClient(SymphonyClientFactory.TYPE.BASIC);
+
+            //With a valid SymAuth we can now init our client.
+            symClient.init(
+                    symAuth,  //Again, see Creating a session
+                    System.getProperty("bot.user") + System.getProperty("bot.domain"),
+                    System.getProperty("symphony.agent.agent.url"),
+                    System.getProperty("symphony.agent.pod.url")
+            );
+
+           
+            logger.info("Finished");
+
+        } catch (InitException e) {
+            logger.error("error", e);
+        }
+
+Once initiated the SymphonyClient can be used to access all clients and services.
