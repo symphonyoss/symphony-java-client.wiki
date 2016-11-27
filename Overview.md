@@ -78,3 +78,5 @@ Example of instantiating the client below: (see [Creating a session](https://git
         }
 
 Once initiated the SymphonyClient can be used to access all clients and services.
+
+[Creating a session](https://github.com/symphonyoss/symphony-java-client/wiki/Creating-a-session)Next topic: 
