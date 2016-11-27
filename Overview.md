@@ -35,3 +35,14 @@ The MessageService also supports a general MessageListener callback for applicat
 
 
 ![SJC Services Design Overview](https://github.com/symphonyoss/symphony-java-client/blob/gh-pages/doc/images/sjc-services-overview.png)
+
+
+## SymphonyClient - Making it easy..
+
+The **SymphonyClient** class (org.symphonyoss.client.SymphonyClient) is a wrapper interface for both clients and services.
+
+This wrapper requires SymAuth object with valid key/session tokens, email of the BOT user and URLs for the POD and Agent Server.  
+
+The SJC comes with a single implementation that can be instantiated from the **SymphonyClientFactory**. The implementation is called **SymphonyBasicClient**.  Initializing this implementation will automatically create all underlying clients and services.  This means your application would be actively connecting and processing all new messages from Symphony POD (through Agent Server).  
+
+In the event you want to only initialize specific clients and services, implement the SymphonyClient interface directly.  
