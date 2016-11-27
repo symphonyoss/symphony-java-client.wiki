@@ -4,4 +4,4 @@ If you're the type of person to just jump in feet first then take a look at the 
 
 [API Doc](https://symphonyoss.github.io/symphony-java-client/index.html)
 
-If not, lets jump into the [overview](https://github.com/symphonyoss/symphony-java-client/wiki/Overview)
+If not, lets jump into the [overview](https://github.com/symphonyoss/symphony-java-client/wiki/Overview)...
