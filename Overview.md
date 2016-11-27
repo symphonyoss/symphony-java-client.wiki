@@ -31,6 +31,7 @@ The Chat and Room services utilize context based objects, such as Chat and Room 
 
 Bot Chat and Room services can automatically construct these objects based on externally initiated traffic to the BOT.  In simple terms listeners support onNewChat and onNewRoom, which are triggered if and when there is an new incoming message.
 
+The MessageService also supports a general MessageListener callback for applications that are looking to consume all traffic. 
 
 
 ![SJC Services Design Overview](https://github.com/symphonyoss/symphony-java-client/blob/gh-pages/doc/images/sjc-services-overview.png)
