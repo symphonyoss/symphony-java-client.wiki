@@ -26,4 +26,11 @@ Services utilize listeners and context based object models to create real-time c
 
 In certain cases such as Message, Chat and Room services dependancies are created to support a natural hierarchy.  For instance, MessageService creates a long poll using the DataFeedClient to consume all new messages in real-time. When the MessageService receives a new message, it will verify message type and dispatch to the appropriate listening service.  Currently the ChatService and RoomService utilize the MessageService to receive new messages (events). 
 
+The Chat and Room services utilize context based objects, such as Chat and Room to support multiple conversations at any given time. These objects are registered with their respective service and maintain internal listeners which receive message callbacks.
+
+
+Bot Chat and Room services can automatically construct these objects based on externally initiated traffic to the BOT.  In simple terms listeners support onNewChat and onNewRoom, which are triggered if and when there is an new incoming message.
+
+
+
 ![SJC Services Design Overview](https://github.com/symphonyoss/symphony-java-client/blob/gh-pages/doc/images/sjc-services-overview.png)
