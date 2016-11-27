@@ -11,7 +11,7 @@ This documentation will attempt to break down each part of the SDK in order to h
 The SJC design is based on three layers.
 
 * Symphony LLC REST API generated endpoints and models.  These should be treated as primitives in terms of Symphony network communications and supported actions.
-* SJC Clients which abstract the generated endpoints and models (including versions) to provide a concise set of SDK features that are assembled by calling one or more generated endpoints. In simple terms, clients provide functional methods that are linked to common unified communications actions.  Examples streamsClient.sendMessage(aMessage) or presenceClient.getUserPresence(id)
+* SJC Clients abstract the generated endpoints and models (including versions) to provide a concise set of SDK features that are assembled by calling one or more generated endpoints. In simple terms, clients provide functional methods that are linked to common unified communications actions.  Examples streamsClient.sendMessage(aMessage) or presenceClient.getUserPresence(id)
 * SJC Services provide higher level abstractions to support real-time capabilities within a BOT application.  In essence, services provide all the scaffolding to manage Chat, Room, Presence, and general message features.  This allows the developer to focus on use cases vs worrying about all the underlying mechanics. All services leverage SJC clients to communicate with Symphony POD and Agent network components.  It's highly recommended that services be uses vs lower level client implementations.  
 
 Nothing prevents a developer from using any layer directly, but it's highly recommended to use services vs lower level client implementations.
