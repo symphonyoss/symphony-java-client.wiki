@@ -1,4 +1,3 @@
-## Creating a session
 
 All calls into Symphony host systems require authorization and session keys. 
 
