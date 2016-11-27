@@ -19,3 +19,11 @@ Nothing prevents a developer from using any layer directly, but it's highly reco
 The following diagram provides a high level design overview:
 ![SJC Design](https://github.com/symphonyoss/symphony-java-client/blob/gh-pages/doc/images/sjc-design.png)
 
+
+## Services Design Overview
+
+Services utilize listeners and context based object models to create real-time capabilities.  Each service will leverage SJC client classes to make the necessary underlying calls to Symphony.  
+
+In certain cases such as Message, Chat and Room services dependancies are created to support a natural hierarchy.  For instance, MessageService creates a long poll using the DataFeedClient to consume all new messages in real-time. When the MessageService receives a new message, it will verify message type and dispatch to the appropriate listening service.  Currently the ChatService and RoomService utilize the MessageService to receive new messages (events). 
+
+![SJC Services Design Overview](https://github.com/symphonyoss/symphony-java-client/blob/gh-pages/doc/images/sjc-services-overview.png)
