@@ -32,4 +32,27 @@ The conversation ID can be converted to a stream ID by replacing all forward sla
 Optionally for chat rooms, you can use the Admin console to search for rooms and display conversation identifiers. 
 
 
+## Retrieving 1:1 or Multi-party stream with the SJC
+
+A stream can be easily obtained using the **StreamsClient** as part of the SJC.  This is required if you are going to send messages without using any of the higher level services (ChatService, RoomService) offered in the SJC.  Either a SymUser(s) or email address is required.  SymUser objects only need the "id" to be populated in the object for lookups to work. 
+
+
+      //From Email
+      Stream stream = symClient2.getStreamsClient().getStreamFromEmail("first.last@company.com");
+ 
+      //From SymUser
+      SymUser symUser = new SymUser();
+      symUser.setId(12345678);
+      Stream stream = symClient2.getStreamsClient().getStream(symUser);
+
+      //From Set<SymUser>
+      Set<SymUser> symUsers = new HashSet<>();
+      symUsers.add(aSymUser);
+      symUsers.add(bSymUser);
+      Stream stream = symClient2.getStreamsClient().getStream(symUsers);
+
+
+
+
+
 
