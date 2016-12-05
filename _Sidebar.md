@@ -14,4 +14,4 @@
 * [1:1 and Multi-Party](https://github.com/symphonyoss/symphony-java-client/wiki/Streams#one-to-one-and-multi-party-conversations)
 * [Chat Rooms](https://github.com/symphonyoss/symphony-java-client/wiki/Streams#chat-rooms)
 * [Finding a stream](https://github.com/symphonyoss/symphony-java-client/wiki/Streams#finding-the-stream-using-the-symphony-desktop-or-admin-console)
-[Retrieving a stream](https://github.com/symphonyoss/symphony-java-client/wiki/Streams#retrieving-11-or-multi-party-stream-with-the-sjc)
+* [Retrieving a stream](https://github.com/symphonyoss/symphony-java-client/wiki/Streams#retrieving-11-or-multi-party-stream-with-the-sjc)
