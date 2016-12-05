@@ -4,6 +4,7 @@
 
 [Overview](https://github.com/symphonyoss/symphony-java-client/wiki/Overview)
 * [SymphonyClient](https://github.com/symphonyoss/symphony-java-client/wiki/Overview#symphonyclient---making-it-easy)
+* [Basic Design](https://github.com/symphonyoss/symphony-java-client/wiki/Overview#sjc-basic-design-overview)
 
 [Creating a session](https://github.com/symphonyoss/symphony-java-client/wiki/Creating-a-session)
 
