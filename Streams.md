@@ -34,7 +34,9 @@ Optionally for chat rooms, you can use the Admin console to search for rooms and
 
 ## Retrieving 1:1 or Multi-party stream with the SJC
 
-A stream can be easily obtained using the **StreamsClient** as part of the SJC.  This is required if you are going to send messages without using any of the higher level services (ChatService, RoomService) offered in the SJC.  Either a SymUser(s) or email address is required.  SymUser objects only need the "id" to be populated in the object for lookups to work. 
+A stream can be easily obtained using the **StreamsClient** as part of the SJC.  This is required if you are going to send messages without using any of the higher level services (ChatService, RoomService) offered in the SJC.  Either a SymUser(s) object or email address is required.  
+
+Note: SymUser objects only need the "id" to be populated in the object for lookups to work. 
 
 
       //From Email
