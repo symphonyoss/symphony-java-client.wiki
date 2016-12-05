@@ -8,5 +8,10 @@
 * [SymphonyClient](https://github.com/symphonyoss/symphony-java-client/wiki/Overview#symphonyclient---making-it-easy)
 
 [Creating a session](https://github.com/symphonyoss/symphony-java-client/wiki/Creating-a-session)
+* [Custom HTTP Client](https://github.com/symphonyoss/symphony-java-client/wiki/Creating-a-session#using-a-custom-http-client)
 
 [Streams](https://github.com/symphonyoss/symphony-java-client/wiki/Streams)
+* [1:1 and Multi-Party](https://github.com/symphonyoss/symphony-java-client/wiki/Streams#one-to-one-and-multi-party-conversations)
+* [Chat Rooms](https://github.com/symphonyoss/symphony-java-client/wiki/Streams#chat-rooms)
+* [Finding a stream](https://github.com/symphonyoss/symphony-java-client/wiki/Streams#finding-the-stream-using-the-symphony-desktop-or-admin-console)
+[Retrieving a stream](https://github.com/symphonyoss/symphony-java-client/wiki/Streams#retrieving-11-or-multi-party-stream-with-the-sjc)
