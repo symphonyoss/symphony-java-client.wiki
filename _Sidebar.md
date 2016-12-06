@@ -17,3 +17,5 @@
 * [Retrieving a stream](https://github.com/symphonyoss/symphony-java-client/wiki/Streams#retrieving-11-or-multi-party-stream-with-the-sjc)
 
 [Chat Service](https://github.com/symphonyoss/symphony-java-client/wiki/Chat-Service)
+
+[Room Service](https://github.com/symphonyoss/symphony-java-client/wiki/Room-Service)
