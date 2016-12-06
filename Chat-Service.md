@@ -47,7 +47,7 @@ The chat object includes the following attributes
 * **Stream** (Stream)     - The stream object representing the conversation
 * **StreamId** (String)   - The stream ID that represents the conversation (Note: setting stream object will set stream ID)
 * **LastMessage** (SymMessage) - Last message published in the conversation
-* **ChatListeners** (Set of ChatListeners) - Listeners that receive the published message
+* **ChatListeners** (Set of ChatListener) - Listeners that receive the published message
 
 
 ## Chat (Object) Listener
@@ -82,6 +82,22 @@ As a continuation of the stub examples above..
 
     }
     
+
+## Adding a chat session
+The chat service supports initiating a chat conversation from the BOT to a destination user(s).  Simply create a chat object, populate **remotusers** (Set of SymUser) and add to the service.  The service will validate all users and associated streams.  This means that if you populate a stream and remote users for a given chat object, the defined stream can be updated by the service to represent the accurate stream for the identified remote users.
+
+    //Creates a Chat session with that will receive messages
+    Chat chat = new Chat();
+    chat.setLocalUser(symClient.getLocalUser());
+    Set<SymUser> remoteUsers = new HashSet<>();
+    remoteUsers.add(symClient.getUsersClient().getUserFromEmail("first.last@comapany.com");
+    chat.setRemoteUsers(remoteUsers);
+
+    //Lets add a listener as described in previous sections. 
+    chat.addListener(new MyChatListener());
+
+    symClient.getChatService().addChat(chat);
+
 
 
 
