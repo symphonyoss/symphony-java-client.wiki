@@ -84,7 +84,7 @@ As a continuation of the stub examples above..
     
 
 ## Adding a chat session
-The chat service supports initiating a chat conversation from the BOT to a destination user(s).  Simply create a chat object, populate **remotusers** (Set of SymUser) and add to the service.  The service will validate all users and associated streams.  This means that if you populate a stream and remote users for a given chat object, the defined stream can be updated by the service to represent the accurate stream for the identified remote users.
+The chat service supports initiating a chat conversation from the BOT to a destination user(s).  Simply create a chat object, populate **remotusers** (Set of SymUser) and add to the service.  The service will validate all users and associated streams.  This means that if you populate a stream and remote users for a given chat object, the defined stream can be replaced during verification. 
 
     //Creates a Chat session with that will receive messages
     Chat chat = new Chat();
