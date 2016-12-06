@@ -87,4 +87,4 @@ As a continuation of the stub examples above..
 
    
 
-
+Next topic: [Room Service](https://github.com/symphonyoss/symphony-java-client/wiki/Room-Service)
