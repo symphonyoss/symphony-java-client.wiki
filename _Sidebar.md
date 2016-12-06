@@ -21,3 +21,5 @@
 [Room Service](https://github.com/symphonyoss/symphony-java-client/wiki/Room-Service)
 
 [Presence Service](https://github.com/symphonyoss/symphony-java-client/wiki/Presence-Service)
+
+[Connections Service](https://github.com/symphonyoss/symphony-java-client/wiki/Connections-Service)
