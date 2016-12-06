@@ -50,6 +50,39 @@ The chat object includes the following attributes
 * **ChatListeners** (Set of ChatListeners) - Listeners that receive the published message
 
 
+## Chat (Object) Listener
+
+Each chat object can have one more listeners defined to actually receive new message events.  When the chat service publishes a onNewChat(Chat) a **ChatListener** can be registered to listen for new messages. 
+
+As a continuation of the stub examples above..
+  
+    ...
+      @Override
+       public onNewChat(Chat chat){
+       //New chat object received dynamically
+
+       //Register listener
+       chat.addListener(new MyChatListener());
+
+       }
+
+       @Override
+       public onChatRemoved(Chat chat){
+       //Service removed chat  
+       }
+
+       class MyChatListener implements ChatListener{
+       
+       @Override
+       void onChatMessage(SymMessage message){
+          System.out.println(message.getMessage());
+       }
+
+       }
+
+    }
+    
+
 
 
    
