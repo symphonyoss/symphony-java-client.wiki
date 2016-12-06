@@ -15,3 +15,5 @@
 * [Chat Rooms](https://github.com/symphonyoss/symphony-java-client/wiki/Streams#chat-rooms)
 * [Identifying a stream](https://github.com/symphonyoss/symphony-java-client/wiki/Streams#finding-the-stream-using-the-symphony-desktop-or-admin-console)
 * [Retrieving a stream](https://github.com/symphonyoss/symphony-java-client/wiki/Streams#retrieving-11-or-multi-party-stream-with-the-sjc)
+
+[Chat Service](https://github.com/symphonyoss/symphony-java-client/wiki/Chat-Service)
