@@ -57,4 +57,4 @@ Note: SymUser objects only need the "id" to be populated in the object for looku
 
 
 
-Next topic: [Streams](https://github.com/symphonyoss/symphony-java-client/wiki/Streams)
+Next topic: [Chat Service](https://github.com/symphonyoss/symphony-java-client/wiki/ChatService)
