@@ -19,3 +19,5 @@
 [Chat Service](https://github.com/symphonyoss/symphony-java-client/wiki/Chat-Service)
 
 [Room Service](https://github.com/symphonyoss/symphony-java-client/wiki/Room-Service)
+
+[Presence Service](https://github.com/symphonyoss/symphony-java-client/wiki/Presence-Service)
