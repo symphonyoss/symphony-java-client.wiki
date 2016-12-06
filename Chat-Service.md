@@ -1,4 +1,4 @@
-The chat service provides capabilities to manage chat sessions dynamically through use of standard **Chat** objects and registered listeners.  The service can detect unique chat sessions on the network and publish the associated chat objects through registered listeners.  The service will keep a cache of chat objects (lazy loaded) that are accessible through the service. Chat objects are automatically enriched with all chat participant detail (**SymUser**).
+The chat service provides real time capabilities to manage chat sessions dynamically through use of standard **Chat** objects and registered listeners.  The service can detect unique chat sessions on the network and publish the associated chat objects through registered listeners.  The service will keep a cache of chat objects (lazy loaded) that are accessible through the service. Chat objects are automatically enriched with all chat participant detail (**SymUser**).
 
 
 The chat service is accessible through a instantiated **SymphonyClient** instance.
