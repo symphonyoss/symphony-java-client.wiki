@@ -19,6 +19,7 @@
 [Chat Service](https://github.com/symphonyoss/symphony-java-client/wiki/Chat-Service)
 * [Chat Service Listener](https://github.com/symphonyoss/symphony-java-client/wiki/Chat-Service#chat-service-listener)
 * [Chat Object](https://github.com/symphonyoss/symphony-java-client/wiki/Chat-Service#chat-object)
+* [Chat (Object) Listener](https://github.com/symphonyoss/symphony-java-client/wiki/Chat-Service#chat-object-listener)
 
 [Room Service](https://github.com/symphonyoss/symphony-java-client/wiki/Room-Service)
 
