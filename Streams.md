@@ -19,7 +19,7 @@ For instance a conversation with userA and userB would have a unique stream iden
 Chat rooms (public or private) are also identifiable as a stream, but do support the ability to add and remove users to the conversation.  Chat rooms are backed by an actual application service within Symphony which is managing the access entitlements and general room properties. 
 
 
-## Finding the stream using the Symphony Desktop or Admin Console
+## Identifying a stream using the Symphony Desktop or Admin Console
 
 The fastest way to identify a stream for a given conversation or room is to use the Symphony desktop.  Click on any timestamp on any given line within the conversation and locate the conversation ID on the bottom of the window.
 
