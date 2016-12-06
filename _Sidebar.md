@@ -20,6 +20,7 @@
 * [Chat Service Listener](https://github.com/symphonyoss/symphony-java-client/wiki/Chat-Service#chat-service-listener)
 * [Chat Object](https://github.com/symphonyoss/symphony-java-client/wiki/Chat-Service#chat-object)
 * [Chat (Object) Listener](https://github.com/symphonyoss/symphony-java-client/wiki/Chat-Service#chat-object-listener)
+* [Adding a chat session](https://github.com/symphonyoss/symphony-java-client/wiki/Chat-Service#adding-a-chat-session)
 
 [Room Service](https://github.com/symphonyoss/symphony-java-client/wiki/Room-Service)
 
