@@ -4,9 +4,13 @@ In addition, the service provides callbacks for various room events such as new 
 
 The room service is accessible through the SymphonyClient
 
+
+    //From SymphonyClient symClient...
+    //...
     symClient.getRoomService();
 
 ## Listening for Room events 
+The **RoomServiceListener** can be registered to the service to support all room event callbacks. 
 
 ## Room Object
 
