@@ -157,3 +157,16 @@ The SJC provides basic search queries through the **StreamsClient**.  Construct 
 
 
 ## Changing room membership
+Adding and removing members from rooms can be managed using the **RoomMembershipClient**.
+
+    ...
+    String roomId = room.getId();
+
+    //Add member to room
+    symClient.getRoomMembershipClient().addMemberToRoom(roomId,member1);
+
+    //Remove member from room
+    symClient.getRoomMembershipClient().removeMemberFromRoom(roomId,member2);
+
+
+## 
