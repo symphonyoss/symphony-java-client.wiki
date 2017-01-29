@@ -23,6 +23,8 @@
 * [Adding a chat session](https://github.com/symphonyoss/symphony-java-client/wiki/Chat-Service#adding-a-chat-session)
 
 [Room Service](https://github.com/symphonyoss/symphony-java-client/wiki/Room-Service)
+* [Room Service Events](https://github.com/symphonyoss/symphony-java-client/wiki/Room-Service#listening-for-room-service-events)
+* [Room Object](https://github.com/symphonyoss/symphony-java-client/wiki/Room-Service#room-object)
 
 [Presence Service](https://github.com/symphonyoss/symphony-java-client/wiki/Presence-Service)
 
