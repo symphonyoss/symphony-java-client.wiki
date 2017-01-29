@@ -14,6 +14,24 @@ The presence service is intended to keep track of all presence updates on a give
 
 
     //Presence update from listener
-    void onUserPresence(Presence presence){
+    void onUserPresence(UserPresence userPresence){
 
     }
+
+
+## Presence States
+The following are presence states 
+    
+    AVAILABLE("AVAILABLE"),
+    
+    BUSY("BUSY"),
+    
+    DO_NOT_DISTURB("DO_NOT_DISTURB"),
+    
+    ON_THE_PHONE("ON_THE_PHONE"),
+    
+    BE_RIGHT_BACK("BE_RIGHT_BACK"),
+    
+    AWAY("AWAY"),
+    
+    OFFLINE("OFFLINE");
