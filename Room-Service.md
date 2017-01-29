@@ -9,7 +9,7 @@ The room service is accessible through the SymphonyClient
     //...
     symClient.getRoomService();
 
-## Listening for Room Service events 
+## Room Service events 
 The **RoomServiceListener** can be registered to the service in support all room event callbacks. 
 
      class aClass implements RoomServiceListener{
@@ -20,7 +20,7 @@ The **RoomServiceListener** can be registered to the service in support all room
      ...
 
 
-### Room service events 
+### Event interfaces 
 
 **New room**
 
