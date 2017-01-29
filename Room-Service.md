@@ -137,5 +137,23 @@ The room service can then be called to create and return a fully populated room 
 
 
 ## Searching for a room
+The SJC provides basic search queries through the **StreamsClient**.  Construct a search using the **SymRoomSearchCriteria** object, which defines the criteria to query/filter on. Executed queries return a result set in the form of **SymRoomSearchResults**, which provide a list of **SymRoomDetail** objects that represent rooms found. 
 
-## Adding a Room
+     //Construct and define search criteria
+     SymRoomSearchCriteria symRoomSearchCriteria = new SymRoomSearchCriteria();
+      
+     symRoomSearchCriteria.setQuery(System.getProperty("TEST ROOM 1"));
+
+     //Execute search
+     SymRoomSearchResults symRoomSearchResults = symClient.getStreamsClient().roomSearch(symRoomSearchCriteria, 0, 100);
+
+     //Iterate through results to identify rooms found
+     for (SymRoomDetail symRoomDetail : symRoomSearchResults.getRooms()) {
+
+      logger.info("Found room {}: {}", symRoomDetail.getRoomAttributes().getName(), symRoomDetail.getRoomSystemInfo().getId());
+
+
+      }
+
+
+## Changing room membership
