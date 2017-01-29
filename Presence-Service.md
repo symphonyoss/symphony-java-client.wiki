@@ -6,7 +6,7 @@ The presence service is intended to keep track of all presence updates on a give
     symClient.getPresenceService()
 
 
-## Registering a listener
+## Presence Listener
 
     class aClass implements PresenceListener{
     ...
