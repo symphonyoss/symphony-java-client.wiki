@@ -25,6 +25,7 @@
 [Room Service](https://github.com/symphonyoss/symphony-java-client/wiki/Room-Service)
 * [Room Service Events](https://github.com/symphonyoss/symphony-java-client/wiki/Room-Service#listening-for-room-service-events)
 * [Room Object](https://github.com/symphonyoss/symphony-java-client/wiki/Room-Service#room-object)
+* [Creating Room](https://github.com/symphonyoss/symphony-java-client/wiki/Room-Service#creating-a-room)
 
 [Presence Service](https://github.com/symphonyoss/symphony-java-client/wiki/Presence-Service)
 
