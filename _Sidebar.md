@@ -30,6 +30,8 @@
 
 [Presence Service](https://github.com/symphonyoss/symphony-java-client/wiki/Presence-Service)
 
+***
+
 [Connections Service](https://github.com/symphonyoss/symphony-java-client/wiki/Connections-Service)
 
 [AI Framework](https://github.com/symphonyoss/symphony-java-client/wiki/AI-Framework)
