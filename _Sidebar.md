@@ -33,6 +33,7 @@
 
 [Presence Service](https://github.com/symphonyoss/symphony-java-client/wiki/Presence-Service)
 * [Presence Listener](https://github.com/symphonyoss/symphony-java-client/wiki/Presence-Service#presence-listener)
+* [Presence States](https://github.com/symphonyoss/symphony-java-client/wiki/Presence-Service#presence-states)
 
 [Connections Service](https://github.com/symphonyoss/symphony-java-client/wiki/Connections-Service)
 
