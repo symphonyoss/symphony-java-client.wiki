@@ -35,3 +35,6 @@ The following are presence states
     AWAY("AWAY"),
     
     OFFLINE("OFFLINE");
+
+
+Next Topic: [Connections Service](https://github.com/symphonyoss/symphony-java-client/wiki/Connections-Service)
