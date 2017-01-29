@@ -171,4 +171,4 @@ Adding and removing members from rooms can be managed using the **RoomMembership
 
 ## 
 
-Next: [https://github.com/symphonyoss/symphony-java-client/wiki/Presence-Service](Presence Service)
+Next: [Presence Service](https://github.com/symphonyoss/symphony-java-client/wiki/Presence-Service)
