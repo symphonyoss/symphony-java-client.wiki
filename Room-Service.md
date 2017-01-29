@@ -114,8 +114,27 @@ The **Room** object provides a structure defining properties, membership and reg
 
 
 
+## Creating a room
+The **SymRoomAttributes** object can be used to define room attributes required to create a room from the service. 
+The room service can then be called to create and return a fully populated room object. It's important to note that the returned object is not registered with the room service nor does it have any listeners registered.  The following example shows the creation and registration of the room to the service.
 
-## Adding a Room listener 
+    //Define the room to create
+    SymRoomAttributes roomAttributes = new SymRoomAttributes();
+    roomAttributes.setName("TEST ROOM 1");
+    roomAttributes.setDescription("SJC Test room creation");
+    roomAttributes.setDiscoverable(true);
+    roomAttributes.setPublic(true);
+
+    //Create the room
+    Room room = symClient.getRoomService().createRoom(roomAttributes);
+
+    //Add the listener
+    symClient.getRoomService().addRoomServiceListener(this);
+
+    //Join the room 
+    symClient.getRoomService().joinRoom(room);
+
+
 
 ## Searching for a room
 
