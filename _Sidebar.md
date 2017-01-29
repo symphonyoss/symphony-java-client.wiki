@@ -29,7 +29,6 @@
 * [Searching for a room](https://github.com/symphonyoss/symphony-java-client/wiki/Room-Service#searching-for-a-room)
 
 [Presence Service](https://github.com/symphonyoss/symphony-java-client/wiki/Presence-Service)
-
 ***
 
 [Connections Service](https://github.com/symphonyoss/symphony-java-client/wiki/Connections-Service)
