@@ -32,7 +32,7 @@
 * [Changing room membership](https://github.com/symphonyoss/symphony-java-client/wiki/Room-Service#changing-room-membership)
 
 [Presence Service](https://github.com/symphonyoss/symphony-java-client/wiki/Presence-Service)
-
+* [Presence Listener](https://github.com/symphonyoss/symphony-java-client/wiki/Presence-Service#presence-listener)
 
 [Connections Service](https://github.com/symphonyoss/symphony-java-client/wiki/Connections-Service)
 
