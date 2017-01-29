@@ -169,6 +169,5 @@ Adding and removing members from rooms can be managed using the **RoomMembership
     symClient.getRoomMembershipClient().removeMemberFromRoom(roomId,member2);
 
 
-## 
 
-Next: [Presence Service](https://github.com/symphonyoss/symphony-java-client/wiki/Presence-Service)
+Next Topic: [Presence Service](https://github.com/symphonyoss/symphony-java-client/wiki/Presence-Service)
