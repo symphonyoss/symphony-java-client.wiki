@@ -20,7 +20,7 @@ The **RoomServiceListener** can be registered to the service in support all room
      ...
 
 
-### Event interfaces 
+### Events 
 
 **New room**
 
