@@ -9,7 +9,7 @@ The room service is accessible through the SymphonyClient
     //...
     symClient.getRoomService();
 
-## Listening for Room events 
+## Listening for Room Service events 
 The **RoomServiceListener** can be registered to the service in support all room event callbacks. 
 
      class aClass implements RoomServiceListener{
@@ -18,6 +18,70 @@ The **RoomServiceListener** can be registered to the service in support all room
 
      symClient.getRoomService().addRoomServiceListener(this);
      ...
+
+
+### Room service events 
+
+**New room**
+
+Service will detect room conversations, cache (lazy) a Room object representing this room and issue new room event.  The consumer of this event then has the opportunity to register the **RoomListener** to listen for room messages.
+    
+    void onNewRoom(Room room);
+
+**Room deactivation**
+
+Notification event when a room is deactivated by an owner.
+
+    void onRoomDeactivatedMessage(RoomDeactivatedMessage roomDeactivatedMessage);
+
+**Room reactivation**
+
+Notification event when a room is reactivated
+
+    void onRoomReactivatedMessage(RoomReactivatedMessage roomReactivatedMessage);
+
+**Room member promoted**
+
+Notification event when a room member is promoted
+
+    void onRoomMemberPromotedToOwnerMessage(RoomMemberPromotedToOwnerMessage roomMemberPromotedToOwnerMessage);
+
+**Room member demotion**
+
+Notification event when a room member is demoted
+
+    void onRoomMemberDemotedFromOwnerMessage(RoomMemberDemotedFromOwnerMessage roomMemberDemotedFromOwnerMessage);
+
+**Room update**
+
+Notification event when a room property (definition) is updated.
+
+    void onRoomUpdatedMessage(RoomUpdatedMessage roomUpdatedMessage);
+
+**User joined room**
+
+Notification event when a user joins a room
+
+    void onUserJoinedRoomMessage(UserJoinedRoomMessage userJoinedRoomMessage);
+
+**User left room**
+
+Notification event when user leaves a room
+
+    void onUserLeftRoomMessage(UserLeftRoomMessage userLeftRoomMessage);
+
+**Room creation**
+
+Notification event when a room is created. 
+
+    void onRoomCreatedMessage(RoomCreatedMessage roomCreatedMessage);
+
+**All room messages**
+
+Notification of all messages related to rooms.  It is highly recommended to register individual **RoomListener** interfaces to Room objects to listen to specific room messages.
+
+    void onMessage(SymMessage symMessage);
+
 
 
 ## Room Object
@@ -47,27 +111,6 @@ The **Room** object provides a structure defining properties, membership and reg
 
      }
      ...
-
-
-void onNewRoom(Room room);
-
-    void onRoomDeactivatedMessage(RoomDeactivatedMessage roomDeactivatedMessage);
-
-    void onRoomMemberDemotedFromOwnerMessage(RoomMemberDemotedFromOwnerMessage roomMemberDemotedFromOwnerMessage);
-
-    void onRoomMemberPromotedToOwnerMessage(RoomMemberPromotedToOwnerMessage roomMemberPromotedToOwnerMessage);
-
-    void onRoomReactivatedMessage(RoomReactivatedMessage roomReactivatedMessage);
-
-    void onRoomUpdatedMessage(RoomUpdatedMessage roomUpdatedMessage);
-
-    void onUserJoinedRoomMessage(UserJoinedRoomMessage userJoinedRoomMessage);
-
-    void onUserLeftRoomMessage(UserLeftRoomMessage userLeftRoomMessage);
-
-    void onRoomCreatedMessage(RoomCreatedMessage roomCreatedMessage);
-
-    void onMessage(SymMessage symMessage);
 
 
 
